@@ -1,12 +1,12 @@
 {
-  "name": "@chntif/mcp-gitlab-workflow",
+  "name": "@iflow-mcp/chntif-mcp-gitlab-workflow",
   "version": "0.1.2",
   "private": false,
   "type": "module",
   "description": "GitLab MCP: supports creating issues from requirements or modifying code and submitting merge requests from existing issues, while also providing a set of atomic GitLab API tools for issue-driven development.",
   "main": "dist/src/server.js",
   "bin": {
-    "mcp-gitlab-workflow": "dist/src/server.js"
+    "iflow-mcp_chntif-mcp-gitlab-workflow": "dist/src/server.js"
   },
   "author": "chntif <tchen1690@gmail.com>",
   "license": "MIT",
